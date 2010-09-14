@@ -1,1 +1,39 @@
 Welcome to the LatexIt wiki!
+
+<h1>Troubleshooting</h1>
+
+If you're getting the "convert failed with error N" error message, please use the following procedure to determine what's wrong.
+
+First, create a file named test.tex and put the contents below in it
+
+bc. \documentclass{article}
+\usepackage[utf8x]{inputenc}
+\pagestyle{empty}
+\begin{document}
+Hello, world
+\end{document}
+
+We're going to run the exact same procedure as LatexIt!. Assuming your file is named test.tex, please run
+
+<code>
+latex -output-directory /tmp -interaction=batchmode test.tex
+</code>
+
+This should create a test.dvi file in your /tmp directory. If you're on Windows, replace /tmp with the appropriate location (usually %TEMP%, which means, for instance, @c:\documents and settings\yourusername\local settings\temp@).
+
+Now we need to crop the dvi file and convert it to ps.
+
+<code>
+dvips -o /tmp/test.ps -E /tmp/test.dvi
+</code>
+
+Finally, and this is where it usually fails, you need to run convert.
+
+<code>
+convert -units PixelsPerInch -density 300 /tmp/test.ps -trim /tmp/test.png
+</code>
+
+Possible raisons for failure include:
+
+* you're on Windows, and LatexIt found c:\system32\convert.exe instead of ImageMagick's convert utility. Please double-check in Tools > Addons > LatexIt > Preferences that the path to convert.exe looks like c:\program files\imagemagickQ4blahblahblah\bin\convert.exe
+* you're on Windows and you're using a 64-bit version of ImageMagick, please see <a href="http://www.imagemagick.org/discourse-server/viewtopic.php?f=3&t=15056&p=52937&hilit=gswin32c#p52945">this thread</a>
