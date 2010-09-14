@@ -1,6 +1,10 @@
 Welcome to the LatexIt wiki!
 
-<h1>Troubleshooting</h1>
+<h1>Quick troubleshooting</h1>
+
+Install the latest development version from <a href="http://jonathan.xulforum.org/files/tblatex.xpi">here</a>. If some step fails, it will display the exact command that failed (the output will be "I ran [some command line"]). Then, copy/paste this command in a terminal and run it for yourself. You will be able to see what went wrong. The temporary files won't be deleted, so that you can reproduce the error!
+
+<h1>Detailed troubleshooting</h1>
 
 If you're getting the "convert failed with error N" error message, please use the following procedure to determine what's wrong.
 
