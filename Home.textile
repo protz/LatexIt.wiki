@@ -1,10 +1,14 @@
 Welcome to the LatexIt wiki!
 
-Are you running Mac OSX and getting "Convert failed with error code 1" errors? See [[LatexIt and MacOS]]!
+<b>Are you running Mac OSX</b> and getting "Convert failed with error code 1" errors? See [[LatexIt and MacOS]]!
+
+<b>Are you running Windows</b>, and getting "Convert failed with error code 1" errors? If you forgot to install Ghostscript, get it <a href="http://sourceforge.net/projects/ghostscript/">here</a>.
+
+If you're not in one of these situations, read on...
 
 <h1>Quick troubleshooting</h1>
 
-The first thing to try is <b>launching Thunderbird from a Terminal</b>. On Linux and MacOS, this will allow you to see the error messages from the various programs involved. On Windows, to see this output, you will need to edit the Thunderbird shortcut that lies on your desktop (right-click > Properties > Shortcut), and add " -console" at the end of the target field (there's a space before the hyphen).
+The first thing to try is <b>launching Thunderbird from a Terminal</b>. On Linux and MacOS, this will allow you to see the error messages from the various programs involved. On Windows, to see this output, you will need to edit the Thunderbird shortcut that lies on your desktop (right-click > Properties > Shortcut), and add " -console" at the end of the target field (don't forget the space before the hyphen).
 
 If you can't figure out the error, you can install the latest development version from <a href="http://jonathan.xulforum.org/files/tblatex.xpi">here</a>. <b>Enable debug output through the options.</b> LatexIt! will try to provide some hints about possible reasons for failure. If some step fails, the output will be "I ran [some command line"]. Then, copy/paste this command line in a terminal and run it for yourself. Because LatexIt! will not delete the temporary files in this case, you will be able to reproduce the error and see what went wrong.
 
