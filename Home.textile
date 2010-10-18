@@ -1,8 +1,10 @@
 Welcome to the LatexIt wiki!
 
+Are you running Mac OSX and getting "Convert failed with error code 1" errors? See [[LatexIt and MacOS]]!
+
 <h1>Quick troubleshooting</h1>
 
-Install the latest development version from <a href="http://jonathan.xulforum.org/files/tblatex.xpi">here</a>. If some step fails, the output will be "I ran [some command line"]. Then, copy/paste this command line in a terminal and run it for yourself. Because LatexIt! will not delete the temporary files in this case, you will be able to reproduce the error and see what went wrong.
+Install the latest development version from <a href="http://jonathan.xulforum.org/files/tblatex.xpi">here</a>. Enable debug output through the options. If some step fails, the output will be "I ran [some command line"]. Then, copy/paste this command line in a terminal and run it for yourself. Because LatexIt! will not delete the temporary files in this case, you will be able to reproduce the error and see what went wrong.
 
 <h1>Detailed troubleshooting</h1>
 
