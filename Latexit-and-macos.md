@@ -1,4 +1,4 @@
-Many people seem to be having trouble running LatexIt! properly with their Macs, due to their systems <b>being improperly configured</b>.
+Many people seem to be having trouble running LatexIt! properly with their Macs.
 
 <h1>Quick workaround</h1>
 
