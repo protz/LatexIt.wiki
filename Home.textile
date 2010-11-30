@@ -1,5 +1,7 @@
 Welcome to the LatexIt wiki!
 
+This is the website of the LatexIt! Thunderbird extension for Thunderbird 2.0+. If you're looking for the stable version, please head to <a href="https://addons.mozilla.org/en-US/thunderbird/addon/48583/">Mozilla's addons website</a>. If you have issues or you're looking for a development version, you're in the right place.
+
 * <b>Are you running Mac OSX</b> and getting "Convert failed with error code 1" errors? See [[LatexIt and MacOS]]!
 * <b>Are you running Windows</b>, and getting "Convert failed with error code 1" errors? If you forgot to install Ghostscript, get it <a href="http://sourceforge.net/projects/ghostscript/">here</a>.
 * <b>Are you running Windows with a 64-bit ImageMagick?</b> Check out <a href="http://www.imagemagick.org/discourse-server/viewtopic.php?f=3&t=15056&p=52937&hilit=gswin32c#p52945">this thread</a>.
