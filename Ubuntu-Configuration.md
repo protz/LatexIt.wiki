@@ -17,6 +17,6 @@ If you have both TeX Live and Imagemagick installed, simply install LatexIt.  Th
 
 3. Path to convert executable: /usr/bin/convert
 
-**If you installed TeX Live from the repos, your latex executable and dvips executable directories should be something like /usr/bin/latex and /usr/bin/dvips, by default.**  In general, you will find these wherever you installed TeX Live.  The convert executable directory should be the same; in general you will find these wherever you installed Imagemagick.
+**If you installed TeX Live from the repos, your latex executable and dvips executable directories should be something like /usr/bin/latex and /usr/bin/dvips, by default.**  In general, you will find these wherever you installed TeX Live.  The convert executable directory should be the same; in general you will find this wherever you installed Imagemagick.
 
 At this point, you should be all set.  If not, see the general troubleshooting procedure [here](https://github.com/protz/LatexIt/wiki).  Enjoy!
