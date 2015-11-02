@@ -11,7 +11,7 @@ The reason is, although your $PATH environment variable is set properly when ope
 
 <h1>Permanent fix (at least for OSX 10.11)</h1>
 
-*In Tools > Add-ons > Latex It! > Preferences > Files and Paths
-*Set `path to latex executable' to be:  /Library/TeX/texbin/latex
-*Set `path to dvips executable' to be:  /Library/TeX/texbin/dvips
-*Set `path to convert executable' to be: /usr/local/bin/convert 
+* In Tools > Add-ons > Latex It! > Preferences > Files and Paths
+* Set `path to latex executable' to be:  /Library/TeX/texbin/latex
+* Set `path to dvips executable' to be:  /Library/TeX/texbin/dvips
+* Set `path to convert executable' to be: /usr/local/bin/convert 
