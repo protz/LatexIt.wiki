@@ -17,6 +17,26 @@ The first thing to try is <b>launching Thunderbird from a Terminal</b>. This wil
 
 If you can't figure out the error from the terminal output, you can install the latest development version from <a href="http://jonathan.xulforum.org/files/tblatex.xpi">here</a>. <b>Then, enable debug output through the options.</b> LatexIt! will try to provide some hints about possible reasons for failure. If some step fails, the output will be "I ran [some command line"]. Then, copy/paste this command line in a terminal and run it for yourself. Because LatexIt! will not delete the temporary files in this case, you will be able to reproduce the error and see what went wrong.
 
+<h1>Issues with ImageMagick</h1>
+
+From some users, it appears that:
+
+
+One must change in `/etc/ImageMagick/policy.xml` the lines
+```
+  <policy domain="coder" rights="none" pattern="PS" />
+  <policy domain="coder" rights="none" pattern="EPS" />
+  <policy domain="coder" rights="none" pattern="PDF" />
+  <policy domain="coder" rights="none" pattern="XPS" />
+```
+to
+```
+  <policy domain="coder" rights="read" pattern="PS" />
+  <policy domain="coder" rights="read" pattern="EPS" />
+  <policy domain="coder" rights="read" pattern="PDF" />
+  <policy domain="coder" rights="read" pattern="XPS" />
+```
+
 <h1>Detailed troubleshooting</h1>
 
 If you're getting the "convert failed with error N" error message, please use the following procedure to determine what's wrong.
